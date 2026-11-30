@@ -48,12 +48,12 @@ Total: **11,807** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 3 | 4 | 1 | 1 | 1 | 29 |
-| 90d | 2026-08-31 | 4 | 6 | 1 | 2 | 1 | 36 |
-| last180d | 2026-06-02 | 4 | 6 | 1 | 2 | 1 | 36 |
-| 360d | 2025-12-04 | 12 | 16 | 1 | 6 | 3 | 104 |
-| last720d | 2024-12-09 | 14 | 26 | 1 | 11 | 4 | 196 |
+| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 3 | 4 | 1 | 1 | 1 | 21 |
+| 90d | 2026-09-01 | 4 | 6 | 1 | 2 | 1 | 36 |
+| last180d | 2026-06-03 | 4 | 6 | 1 | 2 | 1 | 36 |
+| 360d | 2025-12-05 | 12 | 16 | 1 | 6 | 3 | 104 |
+| last720d | 2024-12-10 | 14 | 26 | 1 | 11 | 4 | 196 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for domain-check lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T04:38:53Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T05:09:24Z._
