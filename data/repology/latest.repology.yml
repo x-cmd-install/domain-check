@@ -12,6 +12,18 @@
   origversion: null
   status: rolling
   summary: CLI tool for checking domain availability using RDAP and WHOIS protocols
+- repo: nix_stable_26_11
+  srcname: domain-check
+  visiblename: domain-check
+  version: 1.2.1
+  origversion: null
+  status: newest
+  summary: Tool to check domain availability
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: nix_unstable
   srcname: domain-check
   visiblename: domain-check
