@@ -48,12 +48,12 @@ Total: **11,807** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 3 | 4 | 2 | 1 | 1 | 29 |
-| last180d | 2026-07-03 | 4 | 6 | 2 | 2 | 1 | 36 |
-| 360d | 2026-01-04 | 12 | 16 | 2 | 4 | 3 | 104 |
-| last720d | 2025-01-09 | 14 | 26 | 2 | 11 | 4 | 196 |
+| 30d | 2026-12-01 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 3 | 4 | 2 | 1 | 1 | 29 |
+| last180d | 2026-07-04 | 4 | 6 | 2 | 2 | 1 | 36 |
+| 360d | 2026-01-05 | 12 | 16 | 2 | 4 | 3 | 104 |
+| last720d | 2025-01-10 | 14 | 26 | 2 | 11 | 4 | 196 |
 
 ## Release assets
 
@@ -75,6 +75,15 @@ Total: **11,807** lines of code across **30** files in the top 5 languages.
 | [domain-check-mcp-windows-x86_64.mcpb](https://github.com/saidutt46/domain-check/releases/download/v1.2.1/domain-check-mcp-windows-x86_64.mcpb) | 2.4 MiB | `native/win/x64` |
 | [domain-check-windows-x86_64.exe.zip](https://github.com/saidutt46/domain-check/releases/download/v1.2.1/domain-check-windows-x86_64.exe.zip) | 1.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/domain-check). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.2.1` | ✅ latest |
+| Nix unstable | `1.2.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for domain-check lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `domain-check` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +93,4 @@ Install metadata for domain-check lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:10:48Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:21:06Z._
